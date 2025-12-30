@@ -88,5 +88,6 @@ Buttons are styled for visual feedback only, as per assignment instructions.
 
 ## 📷 Live Demo link
 
+🔗 https://khalida-thummala.github.io/tailwind-basics-assignment/
 
 
